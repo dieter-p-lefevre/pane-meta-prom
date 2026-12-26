@@ -1,0 +1,1 @@
+Parses a CSV stream of URLs captured from tmux panes and extracts HTML meta tag counts into Prometheus metrics. Includes a -q flag to mute stderr.
